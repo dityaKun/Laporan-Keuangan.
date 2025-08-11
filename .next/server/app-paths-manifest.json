@@ -1,0 +1,5 @@
+{
+  "/api/iki/search/route": "app/api/iki/search/route.js",
+  "/create-laporan/page": "app/create-laporan/page.js",
+  "/page": "app/page.js"
+}
